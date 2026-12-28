@@ -26,7 +26,7 @@ awesome 的意思是“精彩的、绝妙的”。
 
 （1）更新不及时，很快过时。
 
-现在，每天出来的新软件太多了，Awesome 仓库难以跟上这种速度，做不到时时更新，收录的很多项目都过时了。
+现在，每天出来的新软件太多了，Awesome 仓库难以跟上这种速度，做不到实时更新，收录的很多项目都过时了。
 
 （2）AI 取代了查阅功能。
 
@@ -118,7 +118,7 @@ Doomers AI 目前的报价是，每次推广20万美元起，包含了视频制�
 
 作者借助大模型，把家乡做成一个可漫游的开放世界（[网址](https://kudowa-zdroj.kotrys.dev/?lang=en)），类似于《GTA 6》。
 
-3、[一个轻量级模型的的内部构造](https://ngrok.com/blog/open-weight-models)（英文）
+3、[一个轻量级模型的内部构造](https://ngrok.com/blog/open-weight-models)（英文）
 
 ![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121601.webp)
 
@@ -192,7 +192,7 @@ Rust 和 GPUI 构建的第三方哔哩哔哩的跨平台桌面客户端，资源
 
 自托管的即时通信软件，可以跑在 Cloudflare Workers，提供 Android / 鸿蒙 / Windows / Linux / Web 客户端。（[@openboard-chat](https://github.com/ruanyf/weekly/issues/14842) 投稿）
 
-11、[破框](https://github.com/holynova/photo-breakout)（Photo ）
+11、[破框](https://github.com/holynova/photo-breakout)（Photo Breakout）
 
 ![](https://cdn.beekka.com/blogimg/asset/202612/bg2026121710.webp)
 
@@ -252,7 +252,7 @@ Cloudflare 从互联网使用量的角度，回顾了2026年，比如世界杯�
 
 1、[极简地球史](https://www.quantamagazine.org/the-evolving-story-of-how-chemistry-became-biology-20261112/)
 
-90亿年前，宇宙诞生。
+约138亿年前，宇宙诞生。
 
 46亿年前，一团气体和尘埃云坍缩成太阳，剧烈地向外释放能量。坍缩后，其余残留的物质碎片相互碰撞并聚集，最终形成了太阳系的各个行星，包括我们所在的地球。
 
